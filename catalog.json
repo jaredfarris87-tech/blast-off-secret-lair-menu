@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-12",
+  "updated": "2026-12-11",
   "drops": [
     {
       "id": "avatarthelastairbenderalottolearn",
@@ -352,7 +352,7 @@
           "label": "Foil",
           "kind": "foil",
           "price": 60.0,
-          "qty": 2,
+          "qty": 1,
           "catalogName": "Brain Dead: New Earth Mentality Foil",
           "sku": "195166320601"
         },
@@ -1110,7 +1110,7 @@
           "label": "Foil",
           "kind": "foil",
           "price": 50.0,
-          "qty": 4,
+          "qty": 3,
           "catalogName": "Create New World Foil",
           "sku": "195166324739"
         }
@@ -2129,7 +2129,7 @@
           "label": "Non-foil",
           "kind": "nonfoil",
           "price": 45.0,
-          "qty": 4,
+          "qty": 2,
           "catalogName": "Dan Hipp NF",
           "sku": "195166327426"
         }
@@ -2186,7 +2186,7 @@
           "label": "Non-foil",
           "kind": "nonfoil",
           "price": 45.0,
-          "qty": 8,
+          "qty": 6,
           "catalogName": "Earths Mightiest Pets NF",
           "sku": "195166327099"
         }
@@ -2238,7 +2238,7 @@
           "label": "Foil",
           "kind": "foil",
           "price": 55.0,
-          "qty": 7,
+          "qty": 6,
           "catalogName": "Hulk Smash Foil",
           "sku": "195166327334"
         },
@@ -2246,7 +2246,7 @@
           "label": "Non-foil",
           "kind": "nonfoil",
           "price": 45.0,
-          "qty": 7,
+          "qty": 6,
           "catalogName": "Hulk Smash NF",
           "sku": "195166327396"
         }
@@ -2303,7 +2303,7 @@
           "label": "Non-foil",
           "kind": "nonfoil",
           "price": 45.0,
-          "qty": 8,
+          "qty": 7,
           "catalogName": "True Believers In Love NF",
           "sku": "195166327242"
         }
@@ -2336,55 +2336,176 @@
       ]
     },
     {
-      "id": "marvelsironman",
-      "title": "Marvel’s Iron Man",
+      "id": "marvelshistoryofheroes",
+      "title": "Marvel’s History of Heroes — Countdown Kit",
       "category": "Marvel",
+      "productType": "countdown",
       "cards": [
-        "Iron Man, Titan of Innovation",
-        "Galvanic Blast",
-        "Commander’s Plate",
-        "Sol Ring",
-        "Inventors’ Fair",
-        "Treasure token"
+        "Molten Duplication",
+        "Fierce Guardianship",
+        "Unbreakable Formation",
+        "Timber Protector",
+        "Biorhythm",
+        "Tainted Pact",
+        "With Great Power…",
+        "Vigor",
+        "Mjölnir, Storm Hammer",
+        "Doctor Strange, Master of Magic",
+        "Champion's Helm",
+        "Force of Virtue",
+        "Heroic Intervention",
+        "Fighter Class",
+        "Court of Bounty",
+        "Devastation",
+        "Unholy Heat",
+        "Villainous Wrath",
+        "Damning Verdict",
+        "Primal Might",
+        "Damn",
+        "Genesis Wave",
+        "Fiery Confluence",
+        "Rogue's Gloves",
+        "Beta Ray Bill",
+        "Snuff Out",
+        "Titanic Ultimatum",
+        "Opposition Agent",
+        "Collective Effort",
+        "Lightning Bolt"
       ],
-      "source": "https://secretlair.wizards.com/us/en/product/1018560/secret-lair-x-marvel-s-iron-man",
+      "source": "https://secretlair.wizards.com/us/en/product/1255609/secret-lair-countdown-kit-marvel-s-history-of-heroes",
       "aliases": {},
-      "notes": "",
-      "image": "assets/e10162079fb04d56e669.webp",
+      "notes": "Each kit includes one of each of these 30 cards. Individual cards can be non-foil, foil or surge foil.",
+      "image": "assets/305549cb16cb928ec18a.webp",
       "variants": [
         {
-          "label": "Standard · confirm finish",
+          "label": "Countdown kit · finishes vary",
           "kind": "standard",
-          "price": 85.0,
+          "price": 265.0,
           "qty": 1,
-          "catalogName": "Iron Man",
-          "sku": "195166284774"
+          "catalogName": "History Of Heros",
+          "sku": "195166331447"
         }
       ],
       "cardImages": [
         {
-          "name": "Iron Man, Titan of Innovation",
-          "image": "assets/674224a8f660f7d51f71.webp"
+          "name": "Molten Duplication",
+          "image": "assets/0abe88f4bfd600510e9a.webp"
         },
         {
-          "name": "Galvanic Blast",
-          "image": "assets/9d1c1e77d53c993dea68.webp"
+          "name": "Fierce Guardianship",
+          "image": "assets/3e3621d793e1d717751f.webp"
         },
         {
-          "name": "Commander’s Plate",
-          "image": "assets/142bf0b533148fda7a29.webp"
+          "name": "Unbreakable Formation",
+          "image": "assets/40bf069427c064d30901.webp"
         },
         {
-          "name": "Sol Ring",
-          "image": "assets/a39af5208c80ba766548.webp"
+          "name": "Timber Protector",
+          "image": "assets/a601d7f757a8a19673cf.webp"
         },
         {
-          "name": "Inventors’ Fair",
-          "image": "assets/60aebc2c1fdf30e1beb7.webp"
+          "name": "Biorhythm",
+          "image": "assets/6cdf6eb776fecfcc6804.webp"
         },
         {
-          "name": "Treasure token",
-          "image": "assets/63b464c3b7f53eee3d7d.webp"
+          "name": "Tainted Pact",
+          "image": "assets/a5c45006278866186ebc.webp"
+        },
+        {
+          "name": "With Great Power…",
+          "image": "assets/96f446de4a710a253542.webp"
+        },
+        {
+          "name": "Vigor",
+          "image": "assets/4339d1da21333efb86df.webp"
+        },
+        {
+          "name": "Mjölnir, Storm Hammer",
+          "image": "assets/e6af852f4e1f9dd575ee.webp"
+        },
+        {
+          "name": "Doctor Strange, Master of Magic",
+          "image": "assets/3d343d1a3786bee1483f.webp"
+        },
+        {
+          "name": "Champion's Helm",
+          "image": "assets/7f353789deda49064a48.webp"
+        },
+        {
+          "name": "Force of Virtue",
+          "image": "assets/cc1519f1959ee9ec64e7.webp"
+        },
+        {
+          "name": "Heroic Intervention",
+          "image": "assets/82187179fd53a96f5a7b.webp"
+        },
+        {
+          "name": "Fighter Class",
+          "image": "assets/dac4b245e0ccef951d97.webp"
+        },
+        {
+          "name": "Court of Bounty",
+          "image": "assets/7542e3484a7efff70df4.webp"
+        },
+        {
+          "name": "Devastation",
+          "image": "assets/fb3c88094c39d49b0b20.webp"
+        },
+        {
+          "name": "Unholy Heat",
+          "image": "assets/528b0d3c3240b7bf1736.webp"
+        },
+        {
+          "name": "Villainous Wrath",
+          "image": "assets/ac774ef94af3c9d2f50a.webp"
+        },
+        {
+          "name": "Damning Verdict",
+          "image": "assets/aea804002ca081f3006b.webp"
+        },
+        {
+          "name": "Primal Might",
+          "image": "assets/e9282b4e6c537c9fe2c1.webp"
+        },
+        {
+          "name": "Damn",
+          "image": "assets/a32c767cf02ffc866a71.webp"
+        },
+        {
+          "name": "Genesis Wave",
+          "image": "assets/ce864adec1f2991c4e67.webp"
+        },
+        {
+          "name": "Fiery Confluence",
+          "image": "assets/901859f2e202e3902afd.webp"
+        },
+        {
+          "name": "Rogue's Gloves",
+          "image": "assets/22cba8f3e7c855ff3cfb.webp"
+        },
+        {
+          "name": "Beta Ray Bill",
+          "image": "assets/c24dc834e98f3d817dd8.webp"
+        },
+        {
+          "name": "Snuff Out",
+          "image": "assets/83cf65a14f38e7a5c320.webp"
+        },
+        {
+          "name": "Titanic Ultimatum",
+          "image": "assets/a3d4a80d85d7b4b0bee9.webp"
+        },
+        {
+          "name": "Opposition Agent",
+          "image": "assets/4a67f5923167b5a626c4.webp"
+        },
+        {
+          "name": "Collective Effort",
+          "image": "assets/607d1754e0f5687456be.webp"
+        },
+        {
+          "name": "Lightning Bolt",
+          "image": "assets/16f145b855ce8c156908.webp"
         }
       ]
     },
@@ -2533,7 +2654,7 @@
           "label": "Foil",
           "kind": "foil",
           "price": 55.0,
-          "qty": 5,
+          "qty": 4,
           "catalogName": "Nyah-ah-ah Foil",
           "sku": "195166344003"
         }
@@ -2587,7 +2708,7 @@
           "label": "Standard · confirm finish",
           "kind": "standard",
           "price": 45.0,
-          "qty": 4,
+          "qty": 3,
           "catalogName": "She Ra",
           "sku": "195166344157"
         },
@@ -2721,14 +2842,6 @@
           "qty": 1,
           "catalogName": "Friendship Is Magic (Non Foil)",
           "sku": "195166324951"
-        },
-        {
-          "label": "Foil",
-          "kind": "foil",
-          "price": 60.0,
-          "qty": 1,
-          "catalogName": "Friendship Is Magic Foil",
-          "sku": "195166324920"
         }
       ],
       "cardImages": [
@@ -2791,7 +2904,7 @@
           "label": "Foil",
           "kind": "foil",
           "price": 65.0,
-          "qty": 7,
+          "qty": 6,
           "catalogName": "Lands Of Equestria Foil",
           "sku": "195166324982"
         }
@@ -3089,7 +3202,7 @@
           "label": "Foil",
           "kind": "foil",
           "price": 75.0,
-          "qty": 7,
+          "qty": 6,
           "catalogName": "Return To Mystical Archive Foil",
           "sku": "195166335728"
         }
@@ -3816,7 +3929,7 @@
           "sku": "195166216355",
           "label": "Commander deck",
           "kind": "standard",
-          "price": 350.0,
+          "price": 340.0,
           "qty": 1,
           "catalogName": "Sliver Swarm"
         }
@@ -3856,7 +3969,7 @@
           "label": "Non-foil",
           "kind": "nonfoil",
           "price": 55.0,
-          "qty": 3,
+          "qty": 1,
           "catalogName": "Stardew A Flicker In The Deep Non Foil",
           "sku": "195166344416"
         }
@@ -3943,7 +4056,7 @@
           "label": "Standard · confirm finish",
           "kind": "standard",
           "price": 55.0,
-          "qty": 3,
+          "qty": 1,
           "catalogName": "Stardew Life In Pelican Town"
         }
       ]
@@ -3975,7 +4088,7 @@
           "label": "Standard · confirm finish",
           "kind": "standard",
           "price": 45.0,
-          "qty": 20,
+          "qty": 16,
           "catalogName": "Stardew Welcome To Stardew Valley",
           "sku": "195166329864"
         },
@@ -4360,15 +4473,15 @@
           "label": "Standard · confirm finish",
           "kind": "standard",
           "price": 70.0,
-          "qty": 4,
+          "qty": 3,
           "catalogName": "Second Breakfast & Beyond",
           "sku": "195166328195"
         },
         {
           "label": "Foil",
           "kind": "foil",
-          "price": 95.0,
-          "qty": 2,
+          "price": 90.0,
+          "qty": 1,
           "catalogName": "Second Breakfast & Beyond Foil",
           "sku": "195166328164"
         }
@@ -4424,17 +4537,9 @@
           "label": "Standard · confirm finish",
           "kind": "standard",
           "price": 45.0,
-          "qty": 6,
+          "qty": 5,
           "catalogName": "Desolation",
           "sku": "195166329789"
-        },
-        {
-          "label": "Foil",
-          "kind": "foil",
-          "price": 55.0,
-          "qty": 1,
-          "catalogName": "Desolation Foil",
-          "sku": "195166329758"
         }
       ],
       "cardImages": [

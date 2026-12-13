@@ -6,13 +6,13 @@ Mobile-friendly, browse-only Secret Lair and pre-owned Commander precon menus fo
 
 ## What is included
 
-- 77 listings (76 Secret Lair drops plus Sliver Swarm) with 130 in-stock inventory variants.
+- 77 listings (76 Secret Lair drops plus Sliver Swarm) with 128 in-stock inventory variants.
 - Prices, quantities, finishes, collection filters, and search by drop or card name.
-- 501 card/token gallery entries with locally hosted artwork and available reverse faces.
+- 525 card/token gallery entries with locally hosted artwork and available reverse faces.
 - Blast Off Gaming branding, logo, arcade font, and links to the main website.
 - No checkout, customer accounts, payment processing, analytics, or backend.
 
-Inventory is a snapshot of the November 12, 2026 catalog export. It is **not synchronized with Square or Wix**. Confirm stock and pricing before launch.
+Inventory is a snapshot of the December 11, 2026 catalog export. It is **not synchronized with Square or Wix**. Confirm stock and pricing before launch.
 
 ## Files
 
@@ -108,7 +108,7 @@ Open `precons/` for the new branded menu. It contains the 22 different precons i
 - Cover images are local in `precons/images/`: 16 original packshots and 6 commander-card reference images. Packaging shown is labeled as reference imagery.
 - Card pictures load directly from Scryfall's CDN inside the viewer; customers do not navigate away. These require network access to `cards.scryfall.io`. Full-size card scans are not bundled locally in this precon addition.
 
-The Secret Lair snapshot is still November 12, 2026. The precon selection is based on October 27, 2026 photos. Neither is an automatic inventory feed.
+The Secret Lair snapshot is still December 11, 2026. The precon selection is based on October 27, 2026 photos. Neither is an automatic inventory feed.
 
 ### Precon QR codes and Wix URLs
 
